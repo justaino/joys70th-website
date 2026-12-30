@@ -49,4 +49,9 @@ Known problems in the RSVP form, which Justice has to fix in Google Forms: "Name
 
 ## Publishing
 
-The site is on Netlify at joys70th.netlify.app. Publish only the `site` folder, to the existing Netlify site, so guests' link stays the same. Ask Justice before publishing. If the address ever changes, update the `og:url` and `og:image` lines in `index.html`, or the WhatsApp preview will break.
+The code is in a public GitHub repo, https://github.com/justaino/joys70th-website. Never commit anything private.
+
+- `dev` is where changes are made and checked.
+- `main` is the live version. Every push to `main` publishes the `site` folder to https://justaino.github.io/joys70th-website/ using `.github/workflows/publish.yml`. Ask Justice before merging into `main`.
+
+The old site is still at https://joys70th.netlify.app. Justice plans to buy a domain name later. If the address ever changes, update the `og:url` and `og:image` lines in `index.html`, or the WhatsApp preview will break.
