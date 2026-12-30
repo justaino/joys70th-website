@@ -24,11 +24,10 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build, so please 
 Don't invent any of these. Ask Justice.
 
 1. Party start time (`startTime`). Justice said on December 30, 2026 that it is not decided yet.
-2. Check-out date. The site says Mon, Nov 1, the morning after the party. When checked on December 30, 2026, the Hyatt page opened on Oct 28 to Oct 31, which would mean leaving on the day of the party. Justice needs to confirm which he wants.
 
 ## Decisions already made
 
-- Check-in is Fri, Oct 29 (Justice changed it from Oct 28 on December 30, 2026).
+- Check-in is Fri, Oct 29 (Justice changed it from Oct 28 on December 30, 2026). Check-out is Mon, Nov 1, the morning after the party. When checked on December 30, 2026, the Hyatt page opened on Oct 28 to Oct 31, so guests need to change the dates there.
 - Yvonne is the person guests contact (not Aqua). The phone and email are in `site/settings.js`. Guests get a WhatsApp button and an Email button. There is no Call button, and the number and address are not written on the page.
 - Design: gold and champagne, with the wax-sealed envelope first. Sharon chose it for the palm trees, so keep them.
 - "70th", never "seventieth". No large gold "Joy" lettering.
