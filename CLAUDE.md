@@ -29,7 +29,7 @@ Don't invent any of these. Ask Justice.
 ## Decisions already made
 
 - Check-in is Fri, Oct 29 (Justice changed it from Oct 28 on December 30, 2026).
-- Yvonne is the person guests contact (not Aqua). The phone and email are in `site/settings.js`.
+- Yvonne is the person guests contact (not Aqua). The phone and email are in `site/settings.js`. Guests get a WhatsApp button and an Email button. There is no Call button, and the number and address are not written on the page.
 - Design: gold and champagne, with the wax-sealed envelope first. Sharon chose it for the palm trees, so keep them.
 - "70th", never "seventieth". No large gold "Joy" lettering.
 - No photo of Joy for now.

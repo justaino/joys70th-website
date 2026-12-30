@@ -11,10 +11,10 @@ const SETTINGS = {
   contactName: "Yvonne",
 
   // Include the + and country code, for example "+353 85 000 0000".
-  // Empty shows "Phone number to be confirmed" and hides the WhatsApp and Call buttons.
+  // Used by the WhatsApp button and not shown on the page. Empty hides the button.
   phone: "+44 7301 124589",
 
-  // Optional backup contact. Empty hides it.
+  // Used by the Email button and not shown on the page. Empty hides the button.
   email: "dabs-once1w@icloud.com",
 
   // The dates guests are told to choose when they book.

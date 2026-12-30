@@ -12,18 +12,17 @@
   if (SETTINGS.phone) {
     const digits = SETTINGS.phone.replace(/\D/g, "");
     const message = "Hi " + SETTINGS.contactName + ", I have a question about Joy's 70th birthday in Cancún.";
-    find("[data-phone]").textContent = SETTINGS.phone;
     find("[data-whatsapp]").href = "https://wa.me/" + digits + "?text=" + encodeURIComponent(message);
-    find("[data-call]").href = "tel:+" + digits;
-    find("[data-phone-buttons]").hidden = false;
+    find("[data-whatsapp]").hidden = false;
   }
 
   if (SETTINGS.email) {
     const link = find("[data-email]");
-    link.textContent = SETTINGS.email;
     link.href = "mailto:" + SETTINGS.email + "?subject=" + encodeURIComponent("Joy's 70th birthday");
-    find("[data-email-line]").hidden = false;
+    link.hidden = false;
   }
+
+  if (SETTINGS.phone || SETTINGS.email) find("[data-contact-pending]").hidden = true;
 
   // ---------- Gold confetti ----------
   const confetti = find("#confetti");
