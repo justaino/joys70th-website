@@ -23,13 +23,13 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build, so please 
 
 Don't invent any of these. Ask Justice.
 
-1. Party start time (`startTime`).
-2. Aqua's phone number with country code (`phone`). Until it's filled in, the page says "Phone number to be confirmed" and the WhatsApp and Call buttons stay hidden.
-3. Whether to show a backup email (`email`).
-4. Check-out date. The site says Mon, Nov 1, the morning after the party. When checked on December 30, 2026, the Hyatt page opened on Oct 28 to Oct 31, which would mean leaving on the day of the party. Justice needs to confirm which he wants.
+1. Party start time (`startTime`). Justice said on December 30, 2026 that it is not decided yet.
+2. Check-out date. The site says Mon, Nov 1, the morning after the party. When checked on December 30, 2026, the Hyatt page opened on Oct 28 to Oct 31, which would mean leaving on the day of the party. Justice needs to confirm which he wants.
 
 ## Decisions already made
 
+- Check-in is Fri, Oct 29 (Justice changed it from Oct 28 on December 30, 2026).
+- Yvonne is the person guests contact (not Aqua). The phone and email are in `site/settings.js`.
 - Design: gold and champagne, with the wax-sealed envelope first. Sharon chose it for the palm trees, so keep them.
 - "70th", never "seventieth". No large gold "Joy" lettering.
 - No photo of Joy for now.
@@ -52,6 +52,6 @@ Known problems in the RSVP form, which Justice has to fix in Google Forms: "Name
 The code is in a public GitHub repo, https://github.com/justaino/joys70th-website. Never commit anything private.
 
 - `dev` is where changes are made and checked.
-- `main` is the live version. Every push to `main` publishes the `site` folder to https://justaino.github.io/joys70th-website/ using `.github/workflows/publish.yml`. Ask Justice before merging into `main`.
+- `main` is the live version. Every push to `main` publishes the `site` folder to https://justaino.github.io/joys70th-website/ using `.github/workflows/publish.yml`. Work only on `dev`. Never merge into `main` until Justice says so.
 
 The old site is still at https://joys70th.netlify.app. Justice plans to buy a domain name later. If the address ever changes, update the `og:url` and `og:image` lines in `index.html`, or the WhatsApp preview will break.

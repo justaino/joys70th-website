@@ -8,17 +8,17 @@ const SETTINGS = {
   startTime: "",
 
   // The person guests should contact.
-  contactName: "Aqua",
+  contactName: "Yvonne",
 
   // Include the + and country code, for example "+353 85 000 0000".
   // Empty shows "Phone number to be confirmed" and hides the WhatsApp and Call buttons.
-  phone: "",
+  phone: "+44 7301 124589",
 
   // Optional backup contact. Empty hides it.
-  email: "",
+  email: "dabs-once1w@icloud.com",
 
   // The dates guests are told to choose when they book.
-  checkIn: "Thu, Oct 28",
+  checkIn: "Fri, Oct 29",
   checkOut: "Mon, Nov 1",
 
 };
