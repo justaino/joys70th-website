@@ -301,6 +301,7 @@ details p { padding-bottom: 18px; }
 details .text-link { display: inline-block; padding: 4px 0; }
 details .in-sentence { display: inline; }
 
+#questions h2 { font-size: clamp(24px, 7.7vw, 40px); } /* keeps "Questions? Contact Yvonne" on one line */
 .pair { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 10px; margin-top: 18px; }
 .sign-off { margin-top: 28px; font: 400 36px/1.1 var(--script); }
 [hidden] { display: none !important; }
