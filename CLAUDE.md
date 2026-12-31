@@ -15,7 +15,9 @@ Justice (Joy's son-in-law) and his wife Sharon. Justice is not a front-end devel
 - `site/index.html` is the wording and links.
 - `site/style.css` is the look, including the envelope animation. The timings are listed in a comment.
 - `site/script.js` fills in the settings and opens the envelope.
-- `site/images/` is the artwork. `share.jpg` is the WhatsApp preview picture.
+- `site/images/` is the artwork. `share.jpg` is the WhatsApp preview picture. The date and place are part of the picture.
+- `RUNBOOK.md` is the how-to for Justice: making changes, publishing, fixing problems, dates and the to-do list. Keep it up to date.
+- `HANDOVER.md` is the prompt Justice pastes to start a new session.
 
 Plain HTML, CSS and JavaScript. There is nothing to install or build, so please don't add a framework. Opening `site/index.html` in a browser is enough to see it.
 
@@ -31,8 +33,10 @@ Don't invent any of these. Ask Justice.
 - Yvonne is the person guests contact (not Aqua). The phone and email are in `site/settings.js`. Guests get a WhatsApp button and an Email button. There is no Call button, and the number and address are not written on the page.
 - Design: gold and champagne, with the wax-sealed envelope first. Sharon chose it for the palm trees, so keep them.
 - "70th", never "seventieth". No large gold "Joy" lettering.
-- The welcome, "Book Your Stay" and "Can I stay longer?" wording was supplied by the family on December 31, 2026. Don't reword it without asking.
+- The welcome, "Book Your Stay" and "Can I stay longer?" wording was supplied by the family on December 31, 2026. Don't reword it without asking. Justice turned down two suggested edits: a warning that Hyatt's page may open on different dates, and smoothing "may be available, subject to availability".
 - The decorative 70 is kept small so Joy's name stands out. The booking deadline, June 15, 2027, keeps its own box.
+- In the FAQ, "Can I stay longer?" comes first and starts open.
+- "Questions? Contact Yvonne" must fit on one line at every screen size.
 - No photo of Joy for now.
 - The venue is written as "Sunscape Cancun Resort & Spa". Don't add "Ocean Front Gazebo" back.
 - Phones first: check every change at 390px wide, then on a computer. The trees should show on the first phone screen.
@@ -46,7 +50,7 @@ Don't invent any of these. Ask Justice.
 - Hotel group booking: https://www.hyatt.com/events/en-US/group-booking/SUCUN/36167903/G-1BGE
 - RSVP form: https://forms.gle/htdjqyXZV99yZAKE7
 
-Known problems in the RSVP form, which Justice has to fix in Google Forms: "Names of accompanying guests" is required, so people coming alone get stuck, and it doesn't ask for a phone number or email.
+Known problems in the RSVP form, which Justice has to fix in Google Forms: "Names of accompanying guests" is required, so people coming alone get stuck, it doesn't ask for a phone number or email, and there is no way to say you can't come. Last checked December 31, 2026. Re-read the live form before mentioning these.
 
 ## Publishing
 
@@ -57,4 +61,18 @@ The code is in a public GitHub repo, https://github.com/justaino/joys70th-websit
 
 The domain joys70th.com was bought from Cloudflare on December 31, 2026. Its DNS records there point to GitHub Pages and must stay on "DNS only" (grey cloud). The custom domain is set in the repo's Pages settings, not in a file. The old justaino.github.io/joys70th-website link redirects to it.
 
-The old Netlify site (joys70th.netlify.app) is being shut down. If the address ever changes, update the `og:url` and `og:image` lines in `index.html`, or the WhatsApp preview will break.
+GitHub Pages must stay on the "GitHub Actions" source. "Deploy from a branch" would publish the wrong folder.
+
+Justice is shutting down the old Netlify site (joys70th.netlify.app). Nothing here depends on it. If the address ever changes, update the `og:url` and `og:image` lines in `index.html`, or the WhatsApp preview will break.
+
+## Checking a change
+
+- Justice sometimes edits files directly. Look for uncommitted and unsaved changes first, and keep them.
+- To test in a real browser, install `playwright-core` in a temporary folder outside this project and use the Chrome already on the Mac. Tap the envelope and wait about 4 seconds before checking the page. Look at the screenshots as well as the measurements.
+- Good widths to try: 320, 390, 768 and 1440.
+- Hyatt blocks automated browsers and shows an error page. That doesn't mean the link is broken. Justice confirmed on December 31, 2026 that the buttons work on a real phone.
+- After a merge into `main`, wait for the publishing job to succeed, then compare the live files with `main`. Pages can be cached for about 10 minutes.
+
+## Ideas on hold
+
+- A short video of the envelope opening, to send on WhatsApp with the link. Justice said to leave it for now.

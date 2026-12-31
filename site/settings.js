@@ -1,5 +1,5 @@
 // THE ONLY FILE YOU NEED TO CHANGE FOR EVERYDAY UPDATES.
-// Type between the quotes, save, and the website updates itself.
+// Type between the quotes and save. Guests see it once it is published (see RUNBOOK.md).
 // Leave something as "" if you don't know it yet.
 
 const SETTINGS = {
