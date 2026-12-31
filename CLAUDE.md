@@ -31,6 +31,8 @@ Don't invent any of these. Ask Justice.
 - Yvonne is the person guests contact (not Aqua). The phone and email are in `site/settings.js`. Guests get a WhatsApp button and an Email button. There is no Call button, and the number and address are not written on the page.
 - Design: gold and champagne, with the wax-sealed envelope first. Sharon chose it for the palm trees, so keep them.
 - "70th", never "seventieth". No large gold "Joy" lettering.
+- The welcome, "Book Your Stay" and "Can I stay longer?" wording was supplied by the family on December 31, 2026. Don't reword it without asking.
+- The decorative 70 is kept small so Joy's name stands out. The booking deadline, June 15, 2027, keeps its own box.
 - No photo of Joy for now.
 - The venue is written as "Sunscape Cancun Resort & Spa". Don't add "Ocean Front Gazebo" back.
 - Phones first: check every change at 390px wide, then on a computer. The trees should show on the first phone screen.

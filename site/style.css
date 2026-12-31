@@ -70,7 +70,7 @@ h1:focus { outline: none; }
 .leaf-right { right: 6px; transform: scaleX(-1); }
 
 .card-text { position: relative; z-index: 2; padding: clamp(46px, 5vw, 70px) 16px 0; }
-.seventy { width: clamp(156px, 17vw, 230px); margin: 0 auto; }
+.seventy { width: clamp(112px, 12vw, 164px); margin: 0 auto; }
 .join { margin-top: 8px; line-height: 1.35; }
 h1 { margin: 4px 0 0; font: 400 clamp(29px, 5vw, 54px)/1.2 var(--display); }
 @media (max-width: 360px) { h1 { font-size: 24px; } } /* keeps her name on one line on small phones */
@@ -260,17 +260,23 @@ h1 { margin: 4px 0 0; font: 400 clamp(29px, 5vw, 54px)/1.2 var(--display); }
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-top: 24px;
+  margin-top: 12px;
   padding: 16px 20px;
   border-radius: 18px;
   background: #faf5eb;
   text-align: left;
 }
 .dates span { display: block; font-size: 18px; }
-.dates strong { font-size: 22px; line-height: 1.2; }
+.dates strong { font-size: 22px; line-height: 1.2; white-space: nowrap; }
 .dates .right { text-align: right; }
 .dates-line { flex: 1 1 20px; height: 1px; background: var(--gold-line); }
-.dates-note { margin: 14px 0 20px; }
+.dates-note { margin-top: 14px; }
+.more { margin-top: 12px; }
+h3 { margin: 30px 0 0; font: 600 22px/1.25 var(--body); }
+.deadline { margin: 26px 0 24px; padding: 18px 20px 20px; border: 1px solid var(--gold-line); border-radius: 18px; }
+.deadline h3 { margin: 0; }
+.deadline p { margin-top: 4px; font-size: clamp(32px, 4vw, 40px); line-height: 1.15; }
+.band .button-note { margin-top: 14px; font-size: 18px; line-height: 1.4; text-wrap: balance; }
 
 .know { padding-top: 0; padding-bottom: 44px; }
 details { border-bottom: 1px solid var(--line); text-align: left; }
