@@ -58,6 +58,12 @@ git switch dev
 | Hotel booking link | In `site/index.html`. It appears twice. |
 | Party date or place | In `site/index.html`, near the top and on the invitation. The WhatsApp picture, `site/images/share.jpg`, also shows the date and place, so it would need to be remade. |
 
+## Seeing how many people visit
+
+Log in to https://dash.cloudflare.com, open Web Analytics and choose joys70th.com. It shows visits, page views, countries, and phone or computer. It doesn't show who visited, and it counts visits, not people.
+
+The counting code is near the bottom of `site/index.html`. In Cloudflare, keep the setting on "Enable with JS Snippet installation". The automatic options don't work while the domain is on "DNS only".
+
 ## If something goes wrong
 
 **My change isn't showing.** Refresh, or try a private window. If it's still missing after 10 minutes, open the publishing jobs page. A green tick means it published. Yellow means it's waiting or running. Red means it failed.

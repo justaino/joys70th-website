@@ -61,6 +61,8 @@ The code is in a public GitHub repo, https://github.com/justaino/joys70th-websit
 
 The domain joys70th.com was bought from Cloudflare on December 31, 2026. Its DNS records there point to GitHub Pages and must stay on "DNS only" (grey cloud). The custom domain is set in the repo's Pages settings, not in a file. The old justaino.github.io/joys70th-website link redirects to it.
 
+Visits are counted with Cloudflare Web Analytics, using the script near the bottom of `index.html`. The token in it is public, not a secret. Cloudflare must stay on "Enable with JS Snippet installation", because automatic setup needs the orange cloud.
+
 GitHub Pages must stay on the "GitHub Actions" source. "Deploy from a branch" would publish the wrong folder.
 
 Justice is shutting down the old Netlify site (joys70th.netlify.app). Nothing here depends on it. If the address ever changes, update the `og:url` and `og:image` lines in `index.html`, or the WhatsApp preview will break.
