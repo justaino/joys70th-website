@@ -1,6 +1,6 @@
 # Joy's 70th birthday website
 
-A small invitation website for Joy Amarachi Aqua's 70th birthday: Sunday, October 31, 2027, at Sunscape Cancun Resort & Spa, Cancún, Mexico. It replaces the current site at https://joys70th.netlify.app.
+A small invitation website for Joy Amarachi Aqua's 70th birthday: Sunday, October 31, 2027, at Sunscape Cancun Resort & Spa, Cancún, Mexico. It is live at https://joys70th.com.
 
 It has four jobs: invite guests, tell them about the hotel, get them to book through the group link, and give them a way to ask questions. Keep it that simple.
 
@@ -53,6 +53,8 @@ Known problems in the RSVP form, which Justice has to fix in Google Forms: "Name
 The code is in a public GitHub repo, https://github.com/justaino/joys70th-website. Never commit anything private.
 
 - `dev` is where changes are made and checked.
-- `main` is the live version. Every push to `main` publishes the `site` folder to https://justaino.github.io/joys70th-website/ using `.github/workflows/publish.yml`. Work only on `dev`. Never merge into `main` until Justice says so.
+- `main` is the live version. Every push to `main` publishes the `site` folder to https://joys70th.com/ using `.github/workflows/publish.yml`. Work only on `dev`. Never merge into `main` until Justice says so.
 
-The old site is still at https://joys70th.netlify.app. Justice plans to buy a domain name later. If the address ever changes, update the `og:url` and `og:image` lines in `index.html`, or the WhatsApp preview will break.
+The domain joys70th.com was bought from Cloudflare on December 31, 2026. Its DNS records there point to GitHub Pages and must stay on "DNS only" (grey cloud). The custom domain is set in the repo's Pages settings, not in a file. The old justaino.github.io/joys70th-website link redirects to it.
+
+The old Netlify site (joys70th.netlify.app) is being shut down. If the address ever changes, update the `og:url` and `og:image` lines in `index.html`, or the WhatsApp preview will break.
