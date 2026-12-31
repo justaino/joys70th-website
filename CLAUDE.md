@@ -50,7 +50,7 @@ Don't invent any of these. Ask Justice.
 - Hotel group booking: https://www.hyatt.com/events/en-US/group-booking/SUCUN/36167903/G-1BGE
 - RSVP form: https://forms.gle/htdjqyXZV99yZAKE7
 
-Known problems in the RSVP form, which Justice has to fix in Google Forms: "Names of accompanying guests" is required, so people coming alone get stuck, it doesn't ask for a phone number or email, and there is no way to say you can't come. Last checked December 31, 2026. Re-read the live form before mentioning these.
+RSVP form, last checked December 31, 2026: Justice made "Names of accompanying guests" optional and added a required phone number question. There is still no way to say you can't come, which only Justice can change in Google Forms. Re-read the live form before mentioning this.
 
 ## Publishing
 

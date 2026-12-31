@@ -106,8 +106,8 @@ GitHub renews the security certificate by itself. If the clouds are orange, that
 
 As of December 31, 2026:
 
-- [ ] RSVP form: make "Names of accompanying guests" optional, so people coming alone don't get stuck
-- [ ] RSVP form: ask for a phone number or email
+- [x] RSVP form: make "Names of accompanying guests" optional, so people coming alone don't get stuck
+- [x] RSVP form: ask for a phone number or email
 - [ ] RSVP form: add a way to say "Sorry, we can't make it"
 - [ ] Decide the party start time and add it
 - [ ] Delete the old Netlify site, joys70th.netlify.app. It still shows the old design
